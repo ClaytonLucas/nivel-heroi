@@ -2,7 +2,6 @@ const heroi = {"nome": "Superman", "experiencia": 2000}
 
 function exibirHeroi(heroi) {
   let xp = "";
-//   console.log(heroi.experiencia);
   if(heroi.experiencia < 1000) {
     xp = "Ferro";
   } else if(heroi.experiencia < 2000) {
@@ -26,5 +25,5 @@ function exibirHeroi(heroi) {
 
 console.log(`O Herói de nome ${heroi.nome} está no nível: ${exibirHeroi(heroi)}`);
 
-// Chamada da função
+
 exibirHeroi(heroi);
